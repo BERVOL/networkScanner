@@ -1,0 +1,15 @@
+scapy
+netifaces
+jinja2
+colorama
+requests
+tqdm
+pandas
+mac-vendor-lookup
+ping3
+python-nmap
+pysnmp
+
+
+
+
